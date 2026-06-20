@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", "ui-sans-serif", "system-ui", sans-serif;
+  --font-serif: "Playfair Display", "ui-serif", "Georgia", serif;
+  --font-mono: "JetBrains Mono", "ui-monospace", "SFMono-Regular", monospace;
+  
+  --color-luxury-navy-950: #050b14;
+  --color-luxury-navy-900: #0a192f;
+  --color-luxury-navy-800: #172a45;
+  --color-luxury-navy-700: #203756;
+  --color-luxury-navy-600: #304d70;
+  
+  --color-luxury-gold-100: #fbf8f3;
+  --color-luxury-gold-200: #f2e4ca;
+  --color-luxury-gold-300: #dfc28d;
+  --color-luxury-gold-400: #d5b06d;
+  --color-luxury-gold-500: #c5a059;
+  --color-luxury-gold-600: #a7813e;
+  --color-luxury-gold-700: #886427;
+  --color-luxury-gold-850: gold;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fafbfc;
+  color: #1a202c;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Luxury animated gradient background helper */
+@keyframes luxuryGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-luxury-gradient {
+  background-size: 200% 200%;
+  animation: luxuryGradient 12s ease infinite;
+}
+
+/* Elegant accessibility outlines for high visibility */
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--color-luxury-gold-550);
+  outline-offset: 4px;
+}
+
+/* Custom scrollbar to keep it incredibly high class */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a1128;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4a537;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b88626;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Iconic Hotel",
+  "description": "A modern, luxury, fully responsive landing page for the prestigious Iconic Hotel brand, featuring ambient styling, interactive booking, and premium amenities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
